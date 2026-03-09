@@ -2,6 +2,7 @@ import { Component } from '@angular/core';
 import { UpperCasePipe, NgFor,NgIf } from '@angular/common';
 import { FormsModule } from '@angular/forms'; // <-- NgModel lives here two way binding
 import { HEROES } from '../mock-heroes';
+import { HeroDetail } from '../hero-detail/hero-detail';
 
 export interface Hero {
   id: number;
@@ -9,7 +10,7 @@ export interface Hero {
 }
 @Component({
   selector: 'app-heroes',
-  imports: [UpperCasePipe, FormsModule, NgFor,NgIf],
+  imports: [UpperCasePipe, FormsModule, NgFor,NgIf,HeroDetail],
   templateUrl: './heroes.html',
   styleUrl: './heroes.css',
 })
