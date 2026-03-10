@@ -1,9 +1,9 @@
-import { Component } from '@angular/core';
 import { UpperCasePipe, NgFor, NgIf } from '@angular/common';
 import { FormsModule } from '@angular/forms'; // <-- NgModel lives here two way binding
-import { HeroDetail } from '../hero-detail/hero-detail';
 import { HeroService } from '../hero';
+import { RouterOutlet, RouterLink } from '@angular/router';
 import { MessageService } from '../message';
+import { Component, OnInit } from '@angular/core';
 
 export interface Hero {
   id: number;
@@ -11,12 +11,12 @@ export interface Hero {
 }
 @Component({
   selector: 'app-heroes',
-  imports: [UpperCasePipe, FormsModule, NgFor, NgIf, HeroDetail],
+  imports: [UpperCasePipe, FormsModule, NgFor, NgIf, RouterOutlet, RouterLink],
   templateUrl: './heroes.html',
   styleUrl: './heroes.css',
 })
 
-export class Heroes {
+export class HeroesComponent implements OnInit {
   hero: Hero = {
     id: 1,
     name: 'Windstorm'
