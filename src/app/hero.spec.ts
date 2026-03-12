@@ -1,7 +1,6 @@
 import { TestBed } from '@angular/core/testing';
 
 import { Hero } from './hero';
-
 describe('Hero', () => {
   let service: Hero;
 
