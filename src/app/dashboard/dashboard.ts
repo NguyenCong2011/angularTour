@@ -4,6 +4,8 @@ import { HeroService } from '../hero';
 import { NgFor } from '@angular/common';
 import { RouterOutlet, RouterLink } from '@angular/router';
 import { Messages } from '../messages/messages';
+import { HeroSearchComponent } from '../hero-search/hero-search';
+
 
 
 
@@ -12,7 +14,7 @@ import { Messages } from '../messages/messages';
   selector: 'app-dashboard',
   templateUrl: './dashboard.html',
   styleUrls: [ './dashboard.css' ],
-  imports: [NgFor, RouterOutlet, RouterLink, Messages]
+  imports: [NgFor, RouterOutlet, RouterLink, HeroSearchComponent,Messages]
 })
 export class DashboardComponent implements OnInit {
   heroes: Hero[] = [];
